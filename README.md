@@ -8,3 +8,12 @@ Tujuan pengembangann:
 - Mudah dikostumisasi
 
 Target Ferrum adalah browser yang dapat digunakan di Windows OS, MacOS, Linux, dan Android
+
+Command check code:
+cargo check
+
+Command run apps:
+cargo run 
+
+Command build apps:
+cargo build
